@@ -31,13 +31,13 @@ public class Main {
             System.out.println("Peso normal");
         }else if (IMC >= 25 && IMC <= 26.9) {
             System.out.println("Situacion peso grado 1");
-        }else if (IMC >= 27&& IMC <= 29.9) {
+        }else if (IMC >= 27 && IMC <= 29.9) {
             System.out.println("Situacion peso grado 2");
-        }else if (IMC >= 30&& IMC <= 34.9) {
+        }else if (IMC >= 30 && IMC <= 34.9) {
             System.out.println("Obesidad tipo 1");
-        }else if (IMC >= 35&& IMC <= 39.9) {
+        }else if (IMC >= 35 && IMC <= 39.9) {
             System.out.println("Obesidad tipo 2");
-        }else if (IMC >= 40&& IMC <= 49.9) {
+        }else if (IMC >= 40 && IMC <= 49.9) {
             System.out.println("Obesidad moderada");
         }else if (IMC >= 50) {
             System.out.println("Obesidad extrema");
